@@ -35,7 +35,7 @@
 
 ### 응답 예시 
 
-`{hostUrl}/banchans?category=main`
+`{서버주소}/banchans?category=main`
 
 #### 하위 카테고리가 없는 카테고리(main/side/soup)
 
@@ -99,7 +99,7 @@
 
 #### 하위 카테고리가 있는 카테고리(best)
 
-`/banchans?category=best`
+`{서버주소}/banchans?category=best`
 
 ```
 // 20200423002957
@@ -238,7 +238,7 @@
 
 ### path 
 
-`/banchans/{banchanId}`
+`{서버주소}/banchans/{banchanId}`
 
 ### Method 
 - `GET`
