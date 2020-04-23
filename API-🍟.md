@@ -1,5 +1,6 @@
-## 반찬 12팀 api 문서
-url: http://54.180.50.220:8080
+## 반찬 12팀 API 
+
+서버 주소: http://54.180.50.220:8080
 
 후에 80포트로 변경될 예정입니다. 
 
@@ -9,7 +10,7 @@ url: http://54.180.50.220:8080
 
 ### path 
 
-/banchans 
+`/banchans`
 
 ### Method 
 - `GET`
@@ -33,6 +34,8 @@ url: http://54.180.50.220:8080
 **best도 하위 카테고리가 있는 카테고리입니다**
 
 ### 응답 예시 
+
+`{hostUrl}/banchans?category=main`
 
 #### 하위 카테고리가 없는 카테고리(main/side/soup)
 
@@ -95,6 +98,8 @@ url: http://54.180.50.220:8080
 ```
 
 #### 하위 카테고리가 있는 카테고리(best)
+
+`/banchans?category=best`
 
 ```
 // 20200423002957
@@ -232,10 +237,11 @@ url: http://54.180.50.220:8080
 ## 반찬 상세 데이터 
 
 ### path 
-/banchan/{banchanId}
+
+`/banchans/{banchanId}`
+
 ### Method 
 - `GET`
-
 
 ### parameter 
 
@@ -246,9 +252,12 @@ url: http://54.180.50.220:8080
 | id |  반찬 id  |
 
 ### 응답 예시 
+
+`/banchans/30`
+
 ```
 // 20200423003927
-// http://localhost:8080/banchans/3
+// http://localhost:8080/banchans/30
 
 {
   "data": {
