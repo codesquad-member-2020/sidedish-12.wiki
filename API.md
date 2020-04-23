@@ -1,5 +1,7 @@
 ## 반찬 12팀 api 문서
+url: http://54.180.50.220:8080
 
+후에 80포트로 변경될 예정입니다. 
 
 ## 카테고리로 반찬 리스트 가져오기
 
@@ -216,7 +218,7 @@
 | 필드명|  		타입       | 필수 값    |
 |----------|:-------------:|:--------:|
 | id  		|   Long   |		true	|
-| image 	| String   |			|
+| image 	| String   |		true	|
 | alt  		| String    |	true		|
 | delivery_type |  String[]  |		true	|
 | title 	|  String |		true 	|
