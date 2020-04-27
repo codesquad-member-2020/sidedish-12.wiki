@@ -58,8 +58,11 @@
         "description": "오늘 저녁은 이상하게 안주빨을 세워보고 싶다!",
         "n_price": "24,000원",
         "s_price": null,
-        "badge": [
-          "이벤트특가"
+         "badge": [
+          {
+            "badge_name": "이벤트특가",
+            "badge_color": "#A176BA"
+          }
         ]
       },
       {
@@ -100,14 +103,11 @@
 `{서버주소}/banchans?category=best`
 
 ```
-// 20200423002957
-// http://localhost:8080/banchans?category=best
-
 {
   "data": [
     {
       "category_id": 2,
-      "name": "할인특가세트상품",
+      "name": "할인특가 세트상품",
       "banchans": [
         {
           "id": 1,
@@ -119,92 +119,51 @@
           ],
           "title": "[소중한식사] 경상도 한상차림",
           "description": "경상도 명물 요리 세 가지를 한 상에!",
-          "n_price": "39,000원",
+          "n_price": "39,000",
           "s_price": "31,200원",
           "badge": [
-            "이벤트특가"
+            {
+              "badge_name": "이벤트특가",
+              "badge_color": "#A176BA"
+            }
           ]
         },
         {
           "id": 2,
-          "image": "https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg",
-          "alt": "베스트 반찬 2",
-          "delivery_type": [
-            "전국택배"
-          ],
-          "title": "[소중한식사] 전라도 한상차림",
-          "description": "전라도 명물 요리 세 가지를 한 상에!",
-          "n_price": "39,000원",
-          "s_price": "31,200원",
-          "badge": [
-            "이벤트특가"
-          ]
-        },
-        {
-          "id": 3,
-          "image": "https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg",
-          "alt": "베스트 반찬 3",
-          "delivery_type": [
-            "전국택배"
-          ],
-          "title": "[소중한식사] 3종세트",
-          "description": "인기반찬 3종세트",
-          "n_price": "39,000원",
-          "s_price": "31,200원",
-          "badge": [
-            "이벤트특가"
-          ]
-        }
-      ]
-    },
-    {
-      "category_id": 3,
-      "name": "풍성한고기반찬",
-      "banchans": [
-        {
-          "id": 1,
-          "image": "https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg",
-          "alt": "[소중한식사] 경상도 한상차림",
+          "image": "https://cdn.bmf.kr/_data/product/HDF4C/954b78f9111bbef54ede9fdcdf1298d8.jpg",
+          "alt": "[딩고] 시그니처 3종 SET",
           "delivery_type": [
             "새벽배송",
             "전국택배"
           ],
-          "title": "[소중한식사] 경상도 한상차림",
-          "description": "경상도 명물 요리 세 가지를 한 상에!",
-          "n_price": "39,000원",
-          "s_price": "31,200원",
+          "title": "[딩고] 시그니처 3종 SET",
+          "description": "오늘 저녁은 이상하게 안주빨을 세워보고 싶다!",
+          "n_price": "32,800",
+          "s_price": "24,000원",
           "badge": [
-            "이벤트특가"
-          ]
-        },
-        {
-          "id": 2,
-          "image": "https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg",
-          "alt": "베스트 반찬 2",
-          "delivery_type": [
-            "전국택배"
-          ],
-          "title": "[소중한식사] 전라도 한상차림",
-          "description": "전라도 명물 요리 세 가지를 한 상에!",
-          "n_price": "39,000원",
-          "s_price": "31,200원",
-          "badge": [
-            "이벤트특가"
+            {
+              "badge_name": "이벤트특가",
+              "badge_color": "#A176BA"
+            }
           ]
         },
         {
           "id": 3,
-          "image": "https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg",
-          "alt": "베스트 반찬 3",
+          "image": "https://cdn.bmf.kr/_data/product/H7F20/dc164f934d614469d097ccd0cd57cb5e.jpg",
+          "alt": "[집밥의완성]초여름보양세트",
           "delivery_type": [
+            "새벽배송",
             "전국택배"
           ],
-          "title": "[소중한식사] 3종세트",
-          "description": "인기반찬 3종세트",
-          "n_price": "39,000원",
-          "s_price": "31,200원",
+          "title": "[집밥의완성]초여름보양세트",
+          "description": "무더위에 대비하는 6월 한상차림 초여름 보양세트",
+          "n_price": "26,000",
+          "s_price": "18,200원",
           "badge": [
-            "이벤트특가"
+            {
+              "badge_name": "이벤트특가",
+              "badge_color": "#A176BA"
+            }
           ]
         }
       ]
@@ -254,39 +213,31 @@
 `/banchans/30`
 
 ```
-// 20200423003927
-// http://localhost:8080/banchans/30
+// 20200427191634
+// http://54.180.50.220:8080/banchans/30
 
 {
   "data": {
-    "top_image": "https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg",
+    "title": "[국물닷컴] 치즈부대찌개 600g",
+    "top_image": "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/4e96f386d5a5c4459bc0ac6ffd0c1fce.jpg",
     "thumb_images": [
-      "https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/fbf29077698ca16f8050e43476b47f38.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/c96c6949efc3391148e9b280a2c5ed0b.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/71411e15d2d961df496f87f08648b345.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/437196dacf46b52b11d0bccbc4231558.jpg"
+      "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/4e96f386d5a5c4459bc0ac6ffd0c1fce.jpg",
+      "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/00327d0df92e29bad02e7387349bed53.jpg",
+      "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/781fea32c56eb102429902a2f62cbaf3.jpg"
     ],
-    "description": "인기반찬 3종세트",
-    "point": "312원",
-    "delivery_info": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
+    "description": "안주용 부대찌개와는 달라 밥말아먹기 딱 좋은",
+    "point": "43원",
+    "delivery_info": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     "delivery_fee": "2,500원 (40,000원 이상 구매 시 무료)",
-    "n_price": "39,000원",
-    "s_price": "31,200원",
+    "n_price": "5,500",
+    "s_price": "4,300원",
     "detail_section": [
-      "https://cdn.bmf.kr/_data/product/H9881/7fb1ddf1adeadc5410cecd79441f7b65.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/b776c59544b516a184d1363c2c802789.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/cc2b4a61db410096db0e3c497096d63f.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/77970960c8efe0992f9746c37062e1e4.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/aa56cec7d2fe4dde0b124c17a06ffda6.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/c9fbe313767400ce21ea83bb2b9d8e96.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/320939f0d0fbe8e4846e20111f1aa4ce.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/5778ae933121c5d131889ecbf5e2874c.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/785291ed7fe3f2a8c7e06f443dea7553.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/92ef47f6efdd0286f6af7f712c3c838d.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/c0319354245ee2963ccb97d60943e8ff.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/07b1864a06f3b0b26af9a7148ac70cfb.jpg",
-      "https://cdn.bmf.kr/_data/product/H9881/ba2aba220a55924a00c668dd13c4cee1.jpg"
+      "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/829c8a3fb87d98ef42ae449215d4c8b7.jpg",
+      "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/25900d6f62866f25c024105e10907f43.png",
+      "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/e52f3fbd48fbe9ff2ac99759cacd0042.png",
+      "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/edd7a54096d6df1b8bc8b318cea0191c.jpg",
+      "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/fb8e6e21faa8284021c1b1c7a1ae1281.jpg",
+      "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/36a0566d2fb69a4bcea946727181836d.jpg"
     ]
   }
 }
