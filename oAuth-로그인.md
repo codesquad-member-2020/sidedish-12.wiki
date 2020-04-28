@@ -8,7 +8,7 @@
 github으로 로그인 완료 후 서버에서 메인 화면(`/`)으로 리다이렉트 시킵니다. 
 서버에서 set-cookie를 한 후 리다이렉트 하기 때문에 cookie에서 jwt 토큰을 확인할 수 있습니다. 
 
-### 응답 
+### 응답 예시 
 ```
 Set-Cookie: token=eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiJib2h5ZW9uLW4ifQ.QzRAzPzSa9ZaK_AT_2MaSdYoODkk4YnIgDHl8k6gUN6oVHdeUF1Y8KcawwJOyJptIXN4jBwOSXmxcAMngBUzLw
 ```
