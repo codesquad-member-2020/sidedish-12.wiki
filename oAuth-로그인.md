@@ -1,7 +1,7 @@
 # oAuth 로그인 
 
 ## 로그인 경로 
-`/githubLogin`
+`http://54.180.50.220:8080/githubLogin`
 
 ## 쿠키 
 
